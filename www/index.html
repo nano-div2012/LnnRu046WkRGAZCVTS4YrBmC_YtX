@@ -1,11 +1,47 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="id">
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
-    <meta http-equiv="Refresh" content="0; url='https://example.com/'" />
-    <script>window.location.replace("https://example.com/");</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080d18"><meta name="description" content="NOXX4 Personal AI">
+<title>NOXX4 AI</title><link rel="stylesheet" href="style.css">
 </head>
-<body style="margin:0;padding:0;background-color:#ffffff;display:flex;justify-content:center;align-items:center;height:100vh;font-family:sans-serif;">
-    Redirecting...
-</body>
-</html>
+<body>
+<div class="app">
+<header class="topbar">
+  <button class="brand" id="newChat" aria-label="Chat baru"><span class="logo">N</span><span><b>NOXX4</b><small>PERSONAL AI</small></span></button>
+  <div class="right"><span class="status"><i></i><span id="statusText">MENGHUBUNGKAN</span></span><button class="icon" id="historyBtn" aria-label="Riwayat">☷</button></div>
+</header>
+<main>
+<aside id="sidePanel" class="sidebar">
+  <div class="side-title">RIWAYAT CHAT <button id="closeHistory" class="icon">×</button></div>
+  <button id="sideNew" class="newchat">＋ Percakapan baru</button><div id="historyList" class="history"></div>
+  <div class="sidebottom"><span class="mini">N</span><span><b>NOXX4</b><small>Key name: REXNOXX4</small></span></div>
+</aside>
+<section class="chat">
+  <div class="welcome" id="welcome">
+    <div class="orb"><span>N</span></div><p class="eyebrow">YOUR PERSONAL INTELLIGENCE</p>
+    <h1>Halo, saya <em>NOXX4.</em></h1>
+    <p class="intro">Teman berpikir, belajar, berkarya, dan memecahkan masalah. Apa yang ingin kamu ketahui hari ini?</p>
+    <div class="suggestions">
+      <button data-prompt="Jelaskan cara kerja kecerdasan buatan dengan sederhana.">✦ <span>Pelajari AI<small>Jelaskan cara kerja AI</small></span></button>
+      <button data-prompt="Bantu saya membuat aplikasi Android dari awal.">⌘ <span>Buat aplikasi<small>Mulai proyek coding</small></span></button>
+      <button data-prompt="Berikan ide bisnis otomotif dengan modal kecil.">↗ <span>Ide bisnis<small>Temukan peluang baru</small></span></button>
+      <button data-prompt="Bantu saya belajar sesuatu yang baru hari ini.">◎ <span>Belajar hal baru<small>Tambah pengetahuan</small></span></button>
+    </div>
+  </div>
+  <div id="messages" class="messages" aria-live="polite"></div>
+  <div class="composer-wrap">
+    <div class="composer">
+      <textarea id="messageInput" rows="1" placeholder="Kirim pesan ke NOXX4..." aria-label="Tulis pesan"></textarea>
+      <div class="compose-bottom">
+        <div class="tools"><button id="voiceBtn" class="tool">🎙 <span>Voice note</span></button>
+          <label class="web"><input id="webToggle" type="checkbox" checked><i></i><span>Web</span></label></div>
+        <div class="sendtools"><small id="recordLabel"></small><button id="sendBtn" class="send" aria-label="Kirim">➤</button></div>
+      </div>
+    </div>
+    <p class="disclaimer">NOXX4 dapat membuat kesalahan. Periksa kembali informasi penting.</p>
+  </div>
+</section>
+</main>
+</div><div id="toast" class="toast"></div><script src="config.js"></script><script src="app.js"></script>
+</body></html>

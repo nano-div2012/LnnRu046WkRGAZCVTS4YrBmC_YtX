@@ -1,6 +1,15 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "ASSD",
+  "packageName": "com.web2apk.assdca67",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "camera",
+    "video",
+    "audio",
+    "location",
+    "file_manager",
+    "bluetooth",
+    "wake_lock"
+  ]
 }
